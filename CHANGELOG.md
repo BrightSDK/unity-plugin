@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.1.3] - 2026-12-01
 ### Security
 - Update native downloader library to 2.0.0 with pinned checksums. The downloader fails closed when the release config has no SHA-256 for an archive.
 - Native library download fails when no pinned checksum exists for the file.
