@@ -11,7 +11,7 @@ using UnityEngine;
 static class BrightSdkDownloaderFFI
 {
     private const string LibName = "bright_sdk_download";
-    private const string DownloaderVersion = "2.0.0";
+    private const string DownloaderVersion = "2.0.2";
     private const string ReleaseBase =
         "https://github.com/BrightSDK/bright-sdk-downloader-rs/releases/download/"
         + DownloaderVersion + "/";
@@ -19,9 +19,9 @@ static class BrightSdkDownloaderFFI
     private static readonly System.Collections.Generic.Dictionary<string, string> NativeLibChecksums =
         new System.Collections.Generic.Dictionary<string, string>
     {
-        { "bright_sdk_download.dll", "71bb9a026b56e0cba864894223ef1acaa4383f1a3e564f8b1d419014ca67821d" },
-        { "libbright_sdk_download.dylib", "27a4fa0638524d77a1b6e0948ccefbe5722dd19cd44f0ad47258a457f2430fc1" },
-        { "libbright_sdk_download.so", "f525cc4ab2da28b1c93a8ee5f2700d59267fa6bcafe103710788219d54d42cf4" },
+        { "bright_sdk_download.dll", "418bce3f4008eec888ed21edd752d3dd98e10711c00fa7d882a8bf906dbfbdbd" },
+        { "libbright_sdk_download.dylib", "b787d5ee093886574c2fe0f7e15c2c2a5098afc66716052b2ec3839941274f72" },
+        { "libbright_sdk_download.so", "997561ef687b914fabd49eec94cccdc1b304aa8f24e3bfb9362b3d760d296de2" },
     };
 
     [DllImport(LibName, CallingConvention = CallingConvention.Cdecl)]
