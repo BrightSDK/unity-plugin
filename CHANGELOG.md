@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.4] - 2026-12-03
+### Fixed
+- Native downloader library 2.0.2: the macOS library is a universal binary (arm64 and x86_64), so the download works on Intel Macs. The pinned checksums are the ones of the 2.0.2 release assets.
+
 ## [1.1.3] - 2026-12-01
 ### Security
 - Update native downloader library to 2.0.0 with pinned checksums. The downloader fails closed when the release config has no SHA-256 for an archive.
